@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 
 import Dashboard from "./pages/Dashboard";
 import PasswordChecker from "./pages/PasswordChecker";
@@ -10,7 +10,7 @@ import FileIntegrity from "./pages/FileIntegrity";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/" element={<Dashboard />} />
 
@@ -44,7 +44,7 @@ function App() {
           element={<FileIntegrity />}
         />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
